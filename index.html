@@ -1,12 +1,17 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta name="google-site-verification" content="RG2XDETcLpH6y_lV6WlkWgYqIT2khXNpA-IWIPNKuwA" />
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="google-site-verification" content="YOUR_ACTUAL_GOOGLE_CODE">
-  <meta name="description" content="PHIN-VAR TECH builds innovative digital solutions, software and technology for businesses.">
+
+  <meta name="google-site-verification" content="RG2XDETcLpH6y_lV6WlkWgYqIT2khXNpA-IWIPNKuwA">
+
+  <meta name="description" content="PHIN-VAR TECH builds innovative software, AI-powered solutions and digital products for businesses worldwide.">
+
+  <meta name="theme-color" content="#080d19">
+
   <title>PHIN-VAR TECH | Building What's Next</title>
+
   <style>
     * {
       margin: 0;
@@ -14,7 +19,9 @@
       box-sizing: border-box;
     }
 
-    html { scroll-behavior: smooth; }
+    html {
+      scroll-behavior: smooth;
+    }
 
     body {
       font-family: Arial, sans-serif;
@@ -29,6 +36,7 @@
       justify-content: space-between;
       align-items: center;
       border-bottom: 1px solid #202b40;
+      background: #080d19;
     }
 
     .logo {
@@ -38,7 +46,9 @@
       color: #fff;
     }
 
-    .logo span { color: #36c6f0; }
+    .logo span {
+      color: #36c6f0;
+    }
 
     nav a {
       color: #c4ccdc;
@@ -47,17 +57,36 @@
       font-size: 14px;
     }
 
-    nav a:hover { color: #36c6f0; }
-
-    .hero {
-      min-height: 580px;
-      padding: 120px 8%;
-      display: flex;
-      align-items: center;
-      background: radial-gradient(ellipse at 80% 40%, #123b60 0%, #080d19 60%);
+    nav a:hover {
+      color: #36c6f0;
     }
 
-    .hero-content { max-width: 720px; }
+    .hero-image {
+      width: 100%;
+      background: #080d19;
+    }
+
+    .hero-image img {
+      width: 100%;
+      height: auto;
+      display: block;
+    }
+
+    .hero {
+      min-height: 500px;
+      padding: 110px 8%;
+      display: flex;
+      align-items: center;
+      background: radial-gradient(
+        ellipse at 80% 40%,
+        #123b60 0%,
+        #080d19 60%
+      );
+    }
+
+    .hero-content {
+      max-width: 720px;
+    }
 
     .tag {
       color: #36c6f0;
@@ -72,7 +101,9 @@
       margin: 22px 0;
     }
 
-    h1 span { color: #36c6f0; }
+    h1 span {
+      color: #36c6f0;
+    }
 
     .hero p {
       color: #b2bfd2;
@@ -90,7 +121,13 @@
       font-weight: bold;
     }
 
-    section { padding: 85px 8%; }
+    .btn:hover {
+      background: #fff;
+    }
+
+    section {
+      padding: 85px 8%;
+    }
 
     .section-title {
       font-size: 35px;
@@ -105,7 +142,10 @@
 
     .grid {
       display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+      grid-template-columns: repeat(
+        auto-fit,
+        minmax(230px, 1fr)
+      );
       gap: 22px;
     }
 
@@ -114,6 +154,11 @@
       border: 1px solid #25344b;
       padding: 28px;
       border-radius: 10px;
+      transition: transform 0.2s;
+    }
+
+    .card:hover {
+      transform: translateY(-5px);
     }
 
     .card h3 {
@@ -121,13 +166,22 @@
       margin-bottom: 12px;
     }
 
-    .card p { color: #aab7ca; font-size: 14px; }
+    .card p {
+      color: #aab7ca;
+      font-size: 14px;
+    }
 
-    .about { background: #0c1423; }
+    .about {
+      background: #0c1423;
+    }
 
     .contact {
       text-align: center;
-      background: radial-gradient(ellipse at center, #123b60, #080d19);
+      background: radial-gradient(
+        ellipse at center,
+        #123b60,
+        #080d19
+      );
     }
 
     .contact p {
@@ -144,11 +198,24 @@
       font-size: 13px;
     }
 
-    @media(max-width: 650px) {
-      header { flex-direction: column; gap: 15px; }
-      nav a { margin: 0 8px; font-size: 12px; }
-      .hero { padding: 90px 7%; }
-      section { padding: 65px 7%; }
+    @media (max-width: 650px) {
+      header {
+        flex-direction: column;
+        gap: 15px;
+      }
+
+      nav a {
+        margin: 0 8px;
+        font-size: 12px;
+      }
+
+      .hero {
+        padding: 80px 7%;
+      }
+
+      section {
+        padding: 65px 7%;
+      }
     }
   </style>
 </head>
@@ -157,6 +224,7 @@
 
 <header>
   <div class="logo">PHIN-VAR<span> TECH</span></div>
+
   <nav>
     <a href="#home">Home</a>
     <a href="#services">Services</a>
@@ -166,72 +234,122 @@
 </header>
 
 <main>
+
+  <section class="hero-image">
+    <img
+      src="images/phinvar-hero.png"
+      alt="PHIN-VAR TECH - Building What's Next"
+    >
+  </section>
+
   <section class="hero" id="home">
     <div class="hero-content">
-      <div class="tag">INNOVATION · TECHNOLOGY · SOLUTIONS</div>
-      <h1>Building <span>What's Next.</span></h1>
+
+      <div class="tag">
+        INNOVATION · TECHNOLOGY · SOLUTIONS
+      </div>
+
+      <h1>
+        Building <span>What's Next.</span>
+      </h1>
+
       <p>
         We create digital solutions that help businesses
         work smarter, solve problems and move forward.
         Technology built with purpose.
       </p>
-      <a href="#services" class="btn">Explore Our Services</a>
+
+      <a href="#services" class="btn">
+        Explore Our Solutions
+      </a>
+
     </div>
   </section>
 
   <section id="services">
+
     <h2 class="section-title">What We Do</h2>
+
     <p class="intro">
       Practical technology solutions designed to support
       businesses and create meaningful digital experiences.
     </p>
 
     <div class="grid">
+
       <div class="card">
         <h3>Software Development</h3>
-        <p>Custom software and applications designed to solve real business problems.</p>
+        <p>
+          Custom software and applications designed
+          to solve real business problems.
+        </p>
       </div>
 
       <div class="card">
         <h3>Web Development</h3>
-        <p>Modern, responsive websites that help businesses establish their digital presence.</p>
-      </div>
-
-      <div class="card">
-        <h3>Business Solutions</h3>
-        <p>Digital systems that improve workflows, organisation and productivity.</p>
+        <p>
+          Modern, responsive websites that help
+          businesses establish their digital presence.
+        </p>
       </div>
 
       <div class="card">
         <h3>AI & Automation</h3>
-        <p>Exploring intelligent technology to simplify everyday business operations.</p>
+        <p>
+          Intelligent technology and automation
+          designed to simplify business operations.
+        </p>
       </div>
+
+      <div class="card">
+        <h3>Business Technology</h3>
+        <p>
+          Digital systems that improve workflows,
+          organisation and productivity.
+        </p>
+      </div>
+
     </div>
   </section>
 
   <section class="about" id="about">
+
     <h2 class="section-title">About PHIN-VAR</h2>
+
     <p class="intro">
-      PHIN-VAR TECH is a technology brand focused on
-      innovation, problem-solving and building useful
-      digital products. Our vision is to make technology
-      practical, accessible and valuable.
+      PHIN-VAR TECH is an independent technology brand
+      focused on innovation, problem-solving and building
+      useful digital products.
+
+      Our vision is to develop technology that creates
+      meaningful value for businesses and people worldwide.
     </p>
+
   </section>
 
   <section id="contact" class="contact">
-    <h2 class="section-title">Let's Build Something.</h2>
+
+    <h2 class="section-title">
+      Let's Build Something.
+    </h2>
+
     <p>
       Have an idea, a project or a business challenge?
-      We'd love to hear about it.
+      We'd love to hear from you.
     </p>
-    <a href="mailto:hello@phinvar.com" class="btn">Contact Us</a>
+
+    <a href="mailto:hello@phinvar.com" class="btn">
+      Contact Us
+    </a>
+
   </section>
+
 </main>
 
 <footer>
   © 2026 PHIN-VAR TECH. All rights reserved.
-  <br>Building What's Next.
+  <br>
+  Building What's Next.
 </footer>
 
 </body>
