@@ -1,18 +1,20 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-  <meta name="google-site-verification" content="RG2XDETcLpH6y_lV6WlkWgYqIT2khXNpA-IWIPNKuwA">
-
-  <meta name="description" content="PHIN-VAR TECH builds innovative software, AI-powered solutions and digital products for businesses worldwide.">
+  <meta name="description" content="PHIN-VAR TECH builds practical software, digital solutions and innovative technology for businesses.">
 
   <meta name="theme-color" content="#080d19">
 
   <title>PHIN-VAR TECH | Building What's Next</title>
 
+  <!-- Keep your original Google verification meta tag here -->
+
   <style>
+
     * {
       margin: 0;
       padding: 0;
@@ -26,413 +28,542 @@
     body {
       font-family: Arial, sans-serif;
       background: #080d19;
-      color: #f5f7ff;
-      line-height: 1.6;
+      color: #ffffff;
+      line-height: 1.7;
     }
 
     header {
-      padding: 22px 8%;
+      width: 100%;
+      padding: 20px 8%;
       display: flex;
       justify-content: space-between;
       align-items: center;
-      border-bottom: 1px solid #202b40;
-      background: #080d19;
+      background: #0d1424;
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+      border-bottom: 1px solid rgba(0, 220, 255, 0.15);
     }
 
     .logo {
-      font-size: 23px;
-      font-weight: 800;
-      letter-spacing: 2px;
-      color: #fff;
+      font-size: 24px;
+      font-weight: bold;
+      letter-spacing: 1px;
+      color: #ffffff;
     }
 
     .logo span {
-      color: #36c6f0;
+      color: #00d9ff;
+    }
+
+    nav {
+      display: flex;
+      gap: 25px;
+      flex-wrap: wrap;
     }
 
     nav a {
-      color: #c4ccdc;
+      color: #dce6f5;
       text-decoration: none;
-      margin-left: 25px;
       font-size: 14px;
+      transition: 0.3s;
     }
 
     nav a:hover {
-      color: #36c6f0;
+      color: #00d9ff;
     }
 
     .hero-image {
       width: 100%;
-      background: #080d19;
+      max-height: 500px;
+      overflow: hidden;
     }
 
     .hero-image img {
       width: 100%;
       height: auto;
+      max-height: 500px;
+      object-fit: cover;
       display: block;
     }
 
     .hero {
-      min-height: 500px;
-      padding: 110px 8%;
+      min-height: 450px;
       display: flex;
       align-items: center;
-      background: radial-gradient(
-        ellipse at 80% 40%,
-        #123b60 0%,
-        #080d19 60%
-      );
+      padding: 80px 10%;
+      background: linear-gradient(135deg, #0d1424, #101f36);
     }
 
     .hero-content {
-      max-width: 720px;
+      max-width: 750px;
     }
 
     .tag {
-      color: #36c6f0;
-      letter-spacing: 3px;
-      font-size: 12px;
+      color: #00d9ff;
+      font-size: 13px;
       font-weight: bold;
+      letter-spacing: 3px;
+      margin-bottom: 20px;
     }
 
-    h1 {
-      font-size: clamp(42px, 7vw, 76px);
-      line-height: 1.1;
-      margin: 22px 0;
+    .hero h1 {
+      font-size: clamp(38px, 6vw, 65px);
+      line-height: 1.2;
+      margin-bottom: 20px;
     }
 
-    h1 span {
-      color: #36c6f0;
+    .hero h1 span {
+      color: #00d9ff;
     }
 
     .hero p {
-      color: #b2bfd2;
-      max-width: 560px;
-      margin-bottom: 32px;
+      color: #c0ccdc;
+      font-size: 18px;
+      max-width: 650px;
+      margin-bottom: 30px;
     }
 
     .btn {
       display: inline-block;
-      padding: 13px 25px;
-      background: #36c6f0;
-      color: #06101c;
-      text-decoration: none;
+      background: #00d9ff;
+      color: #080d19;
+      padding: 13px 27px;
       border-radius: 5px;
+      text-decoration: none;
       font-weight: bold;
+      transition: 0.3s;
     }
 
     .btn:hover {
-      background: #fff;
+      background: #ffffff;
+      transform: translateY(-3px);
     }
 
     section {
-      padding: 85px 8%;
+      padding: 85px 10%;
+      scroll-margin-top: 85px;
     }
 
     .section-title {
-      font-size: 35px;
-      margin-bottom: 15px;
+      text-align: center;
+      font-size: 32px;
+      margin-bottom: 20px;
+      color: #ffffff;
+    }
+
+    .section-title::after {
+      content: "";
+      display: block;
+      width: 65px;
+      height: 3px;
+      background: #00d9ff;
+      margin: 15px auto;
     }
 
     .intro {
-      color: #aab7ca;
-      max-width: 650px;
-      margin-bottom: 38px;
+      max-width: 750px;
+      margin: 0 auto 45px;
+      text-align: center;
+      color: #bdc9da;
     }
 
     .grid {
       display: grid;
-      grid-template-columns: repeat(
-        auto-fit,
-        minmax(230px, 1fr)
-      );
-      gap: 22px;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 25px;
     }
 
     .card {
-      background: #101a2b;
-      border: 1px solid #25344b;
-      padding: 28px;
+      background: #111c30;
+      padding: 30px;
+      border: 1px solid rgba(0, 217, 255, 0.15);
       border-radius: 10px;
-      transition: transform 0.2s;
+      transition: 0.3s;
     }
 
     .card:hover {
       transform: translateY(-5px);
+      border-color: #00d9ff;
     }
 
     .card h3 {
-      color: #36c6f0;
-      margin-bottom: 12px;
+      color: #00d9ff;
+      font-size: 20px;
+      margin-bottom: 15px;
     }
 
     .card p {
-      color: #aab7ca;
-      font-size: 14px;
+      color: #bdc9da;
+      margin-bottom: 12px;
+    }
+
+    .card strong {
+      color: #ffffff;
+    }
+
+    #services {
+      background: #0b1220;
+    }
+
+    #work {
+      background: #080d19;
+    }
+
+    #technologies {
+      background: #0b1220;
     }
 
     .about {
-      background: #0c1423;
+      background: #0d1424;
     }
 
     .contact {
       text-align: center;
-      background: radial-gradient(
-        ellipse at center,
-        #123b60,
-        #080d19
-      );
+      background: linear-gradient(135deg, #101f36, #080d19);
     }
 
     .contact p {
-      color: #c4ccdc;
-      margin: 15px auto 28px;
-      max-width: 550px;
+      color: #bdc9da;
+      margin: 20px auto 30px;
+      max-width: 650px;
     }
 
     footer {
       text-align: center;
-      padding: 25px;
-      border-top: 1px solid #202b40;
-      color: #8492a8;
-      font-size: 13px;
+      padding: 30px 10%;
+      background: #050912;
+      color: #8996a9;
+      font-size: 14px;
+      border-top: 1px solid rgba(0, 217, 255, 0.15);
     }
 
-    @media (max-width: 650px) {
+    @media (max-width: 768px) {
+
       header {
         flex-direction: column;
         gap: 15px;
       }
 
-      nav a {
-        margin: 0 8px;
-        font-size: 12px;
+      nav {
+        justify-content: center;
+        gap: 12px 18px;
       }
 
       .hero {
-        padding: 80px 7%;
+        padding: 65px 7%;
       }
 
       section {
         padding: 65px 7%;
       }
+
+      .grid {
+        grid-template-columns: 1fr;
+      }
+
+      .hero p {
+        font-size: 16px;
+      }
+
+      .section-title {
+        font-size: 27px;
+      }
+
     }
+
   </style>
+
 </head>
 
 <body>
 
-<header>
-  <div class="logo">PHIN-VAR<span> TECH</span></div>
-<nav>
-  <a href="#home">Home</a>
-  <a href="#about">About</a>
-  <a href="#services">Services</a>
-  <a href="#work">Our Work</a>
-  <a href="#technologies">Technologies</a>
-  <a href="#contact">Contact</a>
-</nav>
-</header>
-<main>
+  <!-- HEADER -->
+  <header>
 
-  <section class="hero-image">
-    <img
-      src="phinvar-hero.png"
-      alt="PHIN-VAR TECH - Building What's Next"
-    >
-  </section>
+    <div class="logo">
+      PHIN-VAR<span> TECH</span>
+    </div>
 
-  <section class="hero" id="home">
-    <div class="hero-content">
+    <nav>
+      <a href="#home">Home</a>
+      <a href="#services">Services</a>
+      <a href="#work">Our Work</a>
+      <a href="#technologies">Technologies</a>
+      <a href="#about">About</a>
+      <a href="#contact">Contact</a>
+    </nav>
 
-      <div class="tag">
-        INNOVATION · TECHNOLOGY · SOLUTIONS
+  </header>
+
+  <main>
+
+    <!-- HERO IMAGE -->
+    <section class="hero-image">
+      <img
+        src="phinvar-hero.png"
+        alt="PHIN-VAR TECH - Building What's Next"
+      >
+    </section>
+
+    <!-- HOME -->
+    <section class="hero" id="home">
+
+      <div class="hero-content">
+
+        <div class="tag">
+          INNOVATION · TECHNOLOGY · SOLUTIONS
+        </div>
+
+        <h1>
+          Building <span>What's Next.</span>
+        </h1>
+
+        <p>
+          We create digital solutions that help businesses
+          work smarter, solve problems and move forward.
+          Technology built with purpose.
+        </p>
+
+        <a href="#services" class="btn">
+          Explore Our Solutions
+        </a>
+
       </div>
 
-      <h1>
-        Building <span>What's Next.</span>
-      </h1>
+    </section>
 
-      <p>
-        We create digital solutions that help businesses
-        work smarter, solve problems and move forward.
-        Technology built with purpose.
+    <!-- SERVICES -->
+    <section id="services">
+
+      <h2 class="section-title">What We Do</h2>
+
+      <p class="intro">
+        Practical technology solutions designed to support
+        businesses and create meaningful digital experiences.
       </p>
 
-      <a href="#services" class="btn">
-        Explore Our Solutions
+      <div class="grid">
+
+        <div class="card">
+          <h3>Software Development</h3>
+          <p>
+            Custom software and applications designed
+            to solve real business problems.
+          </p>
+        </div>
+
+        <div class="card">
+          <h3>Web Development</h3>
+          <p>
+            Modern, responsive websites that help
+            businesses establish their digital presence.
+          </p>
+        </div>
+
+        <div class="card">
+          <h3>AI & Automation</h3>
+          <p>
+            Intelligent technology and automation
+            designed to simplify business operations.
+          </p>
+        </div>
+
+        <div class="card">
+          <h3>Business Technology</h3>
+          <p>
+            Digital systems that improve workflows,
+            organisation and productivity.
+          </p>
+        </div>
+
+      </div>
+
+    </section>
+
+    <!-- OUR WORK -->
+    <section id="work">
+
+      <h2 class="section-title">Our Work</h2>
+
+      <p class="intro">
+        We build practical digital solutions and software
+        applications that address real-world business
+        challenges through technology and innovation.
+      </p>
+
+      <div class="grid">
+
+        <div class="card">
+          <h3>ClaimDesk</h3>
+          <p>
+            A claims and business workflow management
+            application designed to organise information,
+            manage processes and improve operational efficiency.
+          </p>
+          <p>
+            <strong>Technologies:</strong>
+            C#, ASP.NET Core, Blazor, PostgreSQL and SQLite.
+          </p>
+        </div>
+
+        <div class="card">
+          <h3>PayFlow</h3>
+          <p>
+            A demonstration digital wallet application
+            exploring transaction management, financial
+            workflows and digital payment concepts.
+          </p>
+          <p>
+            <strong>Technologies:</strong>
+            Python, FastAPI and SQLite.
+          </p>
+          <p>
+            <strong>Note:</strong> Demonstration project.
+            No real-money transactions.
+          </p>
+        </div>
+
+        <div class="card">
+          <h3>Support Mate AI</h3>
+          <p>
+            A technology support platform exploring
+            knowledge management, support workflows
+            and AI-assisted customer service.
+          </p>
+          <p>
+            <strong>Technologies:</strong>
+            Python, FastAPI and SQLite.
+          </p>
+        </div>
+
+      </div>
+
+    </section>
+
+    <!-- TECHNOLOGIES -->
+    <section id="technologies">
+
+      <h2 class="section-title">Technologies & Expertise</h2>
+
+      <p class="intro">
+        We leverage modern programming languages,
+        development frameworks and database technologies
+        to build practical and reliable digital solutions.
+      </p>
+
+      <div class="grid">
+
+        <div class="card">
+          <h3>Programming Languages</h3>
+          <p>Python, C#, JavaScript and SQL.</p>
+        </div>
+
+        <div class="card">
+          <h3>Web Development</h3>
+          <p>HTML, CSS, ASP.NET Core, Blazor and FastAPI.</p>
+        </div>
+
+        <div class="card">
+          <h3>Database Technologies</h3>
+          <p>PostgreSQL and SQLite.</p>
+        </div>
+
+        <div class="card">
+          <h3>Development Tools</h3>
+          <p>Visual Studio Code, Git, GitHub and Render.</p>
+        </div>
+
+      </div>
+
+    </section>
+
+    <!-- ABOUT -->
+    <section class="about" id="about">
+
+      <h2 class="section-title">About PHIN-VAR</h2>
+
+      <p class="intro">
+        PHIN-VAR TECH is an independent technology company
+        focused on innovation, problem-solving and building
+        useful digital products and solutions for businesses.
+      </p>
+
+      <div class="grid">
+
+        <div class="card">
+          <h3>Our Mission</h3>
+          <p>
+            To develop reliable, practical and innovative
+            technology that solves real-world problems
+            and helps businesses grow.
+          </p>
+        </div>
+
+        <div class="card">
+          <h3>Our Vision</h3>
+          <p>
+            To become a recognised technology company
+            building impactful digital products and
+            solutions for businesses worldwide.
+          </p>
+        </div>
+
+        <div class="card">
+          <h3>Our Values</h3>
+          <p>
+            Innovation, integrity, quality, continuous
+            improvement and technology with purpose.
+          </p>
+        </div>
+
+      </div>
+
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="contact">
+
+      <h2 class="section-title">
+        Let's Build Something.
+      </h2>
+
+      <p>
+        Have an idea, a project or a business challenge?
+        We'd love to hear from you.
+      </p>
+
+      <a href="mailto:hello@phinvar.com" class="btn">
+        Contact Us
       </a>
 
-    </div>
-  <section id="technologies" class="about">
+    </section>
 
-  <h2 class="section-title">Technologies & Expertise</h2>
+  </main>
 
-  <p class="intro">
-    We leverage modern programming languages,
-    development frameworks and database technologies
-    to build practical and reliable digital solutions.
-  </p>
+  <!-- FOOTER -->
+  <footer>
 
-  <div class="grid">
+    © 2026 PHIN-VAR TECH. All rights reserved.
 
-    <div class="card">
-      <h3>Programming Languages</h3>
-      <p>
-        Python, C#, JavaScript and SQL.
-      </p>
-    </div>
+    <br>
 
-    <div class="card">
-      <h3>Web Development</h3>
-      <p>
-        HTML, CSS, ASP.NET Core, Blazor and FastAPI.
-      </p>
-    </div>
+    Building What's Next.
 
-    <div class="card">
-      <h3>Database Technologies</h3>
-      <p>
-        PostgreSQL and SQLite.
-      </p>
-    </div>
-
-    <div class="card">
-      <h3>Development Tools</h3>
-      <p>
-        Visual Studio Code, Git, GitHub and Render.
-      </p>
-    </div>
-
-  </div>
-
-</section>
-
-
-
-   <!-- PROJECT 3: SUPPORT MATE AI -->
-    <div class="card">
-
-      <h3>Support Mate AI</h3>
-
-      <p>
-        A technology support platform exploring
-        knowledge management, support workflows
-        and AI-assisted customer service.
-      </p>
-
-      <p>
-        <strong>Technologies:</strong>
-        Python, FastAPI and SQLite.
-      </p>
-
-    </div>
-
-  </div>
-
-</section>
-
-    <h2 class="section-title">What We Do</h2>
-
-    <p class="intro">
-      Practical technology solutions designed to support
-      businesses and create meaningful digital experiences.
-    </p>
-
-    <div class="grid">
-
-      <div class="card">
-        <h3>Software Development</h3>
-        <p>
-          Custom software and applications designed
-          to solve real business problems.
-        </p>
-      </div>
-
-      <div class="card">
-        <h3>Web Development</h3>
-        <p>
-          Modern, responsive websites that help
-          businesses establish their digital presence.
-        </p>
-      </div>
-
-      <div class="card">
-        <h3>AI & Automation</h3>
-        <p>
-          Intelligent technology and automation
-          designed to simplify business operations.
-        </p>
-      </div>
-
-      <div class="card">
-        <h3>Business Technology</h3>
-        <p>
-          Digital systems that improve workflows,
-          organisation and productivity.
-        </p>
-      </div>
-
-    </div>
-  </section>
-div class="card">
-      <h3>Our Vision</h3>
-      <p>
-        To become a recognised technology company
-        building impactful digital products and
-        solutions for businesses worldwide.
-      </p>
-    </div>
-
-    <div class="card">
-      <h3>Our Values</h3>
-      <p>
-        Innovation, integrity, quality, continuous
-        improvement and technology with purpose.
-      </p>
-    </div>
-
-  </div>
-
-</section>
-
-    <h2 class="section-title">About PHIN-VAR</h2>
-
-    <p class="intro">
-      PHIN-VAR TECH is an independent technology brand
-      focused on innovation, problem-solving and building
-      useful digital products.
-
-      Our vision is to develop technology that creates
-      meaningful value for businesses and people worldwide.
-    </p>
-
-  </section>
-
-  <section id="contact" class="contact">
-
-    <h2 class="section-title">
-      Let's Build Something.
-    </h2>
-
-    <p>
-      Have an idea, a project or a business challenge?
-      We'd love to hear from you.
-    </p>
-
-    <a href="mailto:hello@phinvar.com" class="btn">
-      Contact Us
-    </a>
-
-  </section>
-
-</main>
-
-<footer>
-  © 2026 PHIN-VAR TECH. All rights reserved.
-  <br>
-  Building What's Next.
-</footer>
+  </footer>
 
 </body>
+
 </html>
+
+
+
+3. Your license.txt file
+Keep this as a separate file named exactly license.txt. If you haven't chosen a licence yet, a simple proprietary notice is:
+
+Copyright (c) 2026 PHIN-VAR TECH.
+
+All rights reserved.
+
+This website and its original content, design, branding,
+and associated materials are the property of PHIN-VAR TECH.
