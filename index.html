@@ -1,19 +1,59 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
-
   <meta charset="UTF-8">
-
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-  <meta name="description" content="PHIN-VAR TECH builds innovative software, digital solutions and technology for businesses.">
+  <title>PHIN-VAR TECH | Software, Technology & Digital Solutions</title>
 
-  <meta name="theme-color" content="#080d19">
+  <meta name="description" content="PHIN-VAR TECH builds software, web applications, digital platforms and technology solutions that help businesses work smarter and grow.">
+  <meta name="keywords" content="PHIN-VAR TECH, software development, web development, business technology, application development, South Africa">
+  <meta name="author" content="PHIN-VAR TECH">
+  <meta name="robots" content="index, follow">
+  <meta name="theme-color" content="#07111f">
 
-  <title>PHIN-VAR TECH | Building What's Next</title>
+  <link rel="canonical" href="https://phin-var.onrender.com/">
+
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="PHIN-VAR TECH | Building What's Next">
+  <meta property="og:description" content="Technology solutions, software development and digital innovation for businesses.">
+  <meta property="og:url" content="https://phin-var.onrender.com/">
+  <meta property="og:site_name" content="PHIN-VAR TECH">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Organization",
+    "name": "PHIN-VAR TECH",
+    "url": "https://phin-var.onrender.com/",
+    "email": "hello@phinvar.com",
+    "description": "PHIN-VAR TECH builds software, digital platforms and technology solutions for businesses."
+  }
+  </script>
 
   <style>
+    /* =========================
+       1. GLOBAL SETTINGS
+    ========================= */
+
+    :root {
+      --background: #07111f;
+      --background-light: #0b192b;
+      --surface: #102238;
+      --surface-light: #142b43;
+      --cyan: #27d9e8;
+      --cyan-light: #8af4fa;
+      --white: #f5f9ff;
+      --muted: #9aadc1;
+      --border: rgba(138, 244, 250, 0.14);
+      --shadow: 0 20px 60px rgba(0, 0, 0, 0.28);
+      --radius: 18px;
+      --max-width: 1160px;
+    }
 
     * {
       margin: 0;
@@ -22,39 +62,2108 @@
     }
 
     html {
-      background: #080d19;
+      scroll-behavior: smooth;
+      scroll-padding-top: 90px;
     }
 
     body {
-      margin: 0;
-      padding: 0;
-      background: #080d19;
-      font-family: Arial, sans-serif;
-      min-height: 100vh;
+      background: var(--background);
+      color: var(--white);
+      font-family: "DM Sans", sans-serif;
+      line-height: 1.7;
+      overflow-x: hidden;
     }
 
-    .phinvar-full-design {
+    body, button, input, textarea {
+      font-family: "DM Sans", sans-serif;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    button {
+      cursor: pointer;
+    }
+
+    img {
+      max-width: 100%;
       display: block;
-      width: 100%;
-      max-width: 1200px;
-      height: auto;
+    }
+
+    .container {
+      width: min(92%, var(--max-width));
       margin: 0 auto;
     }
 
-  </style>
+    .section {
+      padding: 105px 0;
+    }
 
+    .section-label {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      color: var(--cyan);
+      font-size: 0.78rem;
+      font-weight: 800;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      margin-bottom: 17px;
+    }
+
+    .section-label::before {
+      content: "";
+      width: 25px;
+      height: 2px;
+      background: var(--cyan);
+    }
+
+    .section-heading {
+      font-family: "Space Grotesk", sans-serif;
+      font-size: clamp(2rem, 4vw, 3.3rem);
+      line-height: 1.15;
+      letter-spacing: -1.5px;
+      max-width: 750px;
+      margin-bottom: 20px;
+    }
+
+    .section-description {
+      color: var(--muted);
+      max-width: 680px;
+      font-size: 1.02rem;
+    }
+
+    .accent {
+      color: var(--cyan);
+    }
+
+    .gradient-text {
+      background: linear-gradient(100deg, #ffffff 5%, #27d9e8 85%);
+      -webkit-background-clip: text;
+      background-clip: text;
+      color: transparent;
+    }
+
+    /* =========================
+       2. NAVIGATION
+    ========================= */
+
+    .navbar {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      z-index: 1000;
+      background: rgba(7, 17, 31, 0.88);
+      backdrop-filter: blur(18px);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .nav-content {
+      min-height: 82px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 30px;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      flex-shrink: 0;
+    }
+
+    .brand-symbol {
+      width: 43px;
+      height: 43px;
+      display: grid;
+      place-items: center;
+      border: 1px solid var(--cyan);
+      border-radius: 12px;
+      color: var(--cyan);
+      font-family: "Space Grotesk", sans-serif;
+      font-weight: 800;
+      font-size: 1rem;
+      box-shadow: 0 0 22px rgba(39, 217, 232, 0.13);
+    }
+
+    .brand-name {
+      font-family: "Space Grotesk", sans-serif;
+      font-size: 1.05rem;
+      font-weight: 800;
+      letter-spacing: 1px;
+    }
+
+    .brand-name span {
+      color: var(--cyan);
+    }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 27px;
+      list-style: none;
+    }
+
+    .nav-links a {
+      color: #c3d0de;
+      font-size: 0.88rem;
+      font-weight: 600;
+      transition: color 0.25s ease;
+    }
+
+    .nav-links a:hover {
+      color: var(--cyan);
+    }
+
+    .nav-contact {
+      padding: 11px 19px;
+      border: 1px solid var(--cyan);
+      border-radius: 8px;
+      color: var(--cyan) !important;
+    }
+
+    .nav-contact:hover {
+      background: var(--cyan);
+      color: var(--background) !important;
+    }
+
+    .menu-toggle {
+      display: none;
+      background: transparent;
+      border: 1px solid var(--border);
+      color: white;
+      font-size: 1.5rem;
+      width: 44px;
+      height: 44px;
+      border-radius: 8px;
+    }
+
+    /* =========================
+       3. HERO SECTION
+    ========================= */
+
+    .hero {
+      min-height: 760px;
+      padding: 155px 0 100px;
+      display: flex;
+      align-items: center;
+      position: relative;
+      overflow: hidden;
+      background:
+        radial-gradient(ellipse at 75% 35%, rgba(18, 105, 132, 0.20), transparent 38%),
+        radial-gradient(ellipse at 10% 80%, rgba(39, 217, 232, 0.07), transparent 35%),
+        var(--background);
+    }
+
+    .hero::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      opacity: 0.14;
+      background-image:
+        linear-gradient(rgba(39,217,232,0.13) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(39,217,232,0.13) 1px, transparent 1px);
+      background-size: 55px 55px;
+      mask-image: linear-gradient(to bottom, black, transparent 90%);
+      pointer-events: none;
+    }
+
+    .hero-grid {
+      position: relative;
+      z-index: 1;
+      display: grid;
+      grid-template-columns: 1.15fr 0.85fr;
+      align-items: center;
+      gap: 50px;
+    }
+
+    .hero-tag {
+      display: inline-flex;
+      align-items: center;
+      gap: 9px;
+      padding: 9px 14px;
+      border: 1px solid var(--border);
+      border-radius: 30px;
+      background: rgba(16, 34, 56, 0.65);
+      color: var(--cyan-light);
+      font-size: 0.78rem;
+      letter-spacing: 1px;
+      margin-bottom: 28px;
+    }
+
+    .hero-tag span {
+      width: 7px;
+      height: 7px;
+      background: var(--cyan);
+      border-radius: 50%;
+      box-shadow: 0 0 12px var(--cyan);
+    }
+
+    .hero h1 {
+      font-family: "Space Grotesk", sans-serif;
+      font-size: clamp(3rem, 6.3vw, 5.5rem);
+      line-height: 1.02;
+      letter-spacing: -3px;
+      max-width: 760px;
+      margin-bottom: 25px;
+    }
+
+    .hero-description {
+      color: #a9bbcd;
+      font-size: 1.08rem;
+      max-width: 590px;
+      margin-bottom: 35px;
+    }
+
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 15px;
+    }
+
+    .button {
+      display: inline-flex;
+      justify-content: center;
+      align-items: center;
+      gap: 10px;
+      padding: 14px 23px;
+      border-radius: 8px;
+      font-size: 0.91rem;
+      font-weight: 800;
+      border: 1px solid transparent;
+      transition: 0.25s ease;
+    }
+
+    .button-primary {
+      background: var(--cyan);
+      color: #06121e;
+    }
+
+    .button-primary:hover {
+      background: var(--cyan-light);
+      transform: translateY(-3px);
+      box-shadow: 0 12px 28px rgba(39, 217, 232, 0.18);
+    }
+
+    .button-outline {
+      color: white;
+      border-color: rgba(255,255,255,0.24);
+      background: transparent;
+    }
+
+    .button-outline:hover {
+      border-color: var(--cyan);
+      color: var(--cyan);
+      transform: translateY(-3px);
+    }
+
+    /* 3D PV SYMBOL */
+
+    .hero-visual {
+      min-height: 410px;
+      display: grid;
+      place-items: center;
+      perspective: 1000px;
+      position: relative;
+    }
+
+    .visual-orbit {
+      position: absolute;
+      width: 330px;
+      height: 330px;
+      border: 1px solid rgba(39, 217, 232, 0.25);
+      border-radius: 50%;
+      transform: rotateX(68deg) rotateZ(-25deg);
+      box-shadow: 0 0 35px rgba(39, 217, 232, 0.08);
+    }
+
+    .visual-orbit.orbit-two {
+      width: 400px;
+      height: 400px;
+      transform: rotateX(68deg) rotateZ(45deg);
+      border-color: rgba(39, 217, 232, 0.12);
+    }
+
+    .pv-cube {
+      width: 190px;
+      height: 190px;
+      position: relative;
+      transform-style: preserve-3d;
+      animation: cubeRotate 18s linear infinite;
+    }
+
+    .cube-face {
+      position: absolute;
+      width: 190px;
+      height: 190px;
+      display: grid;
+      place-items: center;
+      background: linear-gradient(145deg, rgba(22, 75, 99, 0.94), rgba(7, 17, 31, 0.98));
+      border: 2px solid rgba(39, 217, 232, 0.75);
+      color: var(--cyan);
+      font-family: "Space Grotesk", sans-serif;
+      font-size: 3.4rem;
+      font-weight: 800;
+      text-shadow: 0 0 25px rgba(39, 217, 232, 0.5);
+      box-shadow: inset 0 0 35px rgba(39, 217, 232, 0.13);
+      backface-visibility: visible;
+    }
+
+    .cube-front  { transform: translateZ(95px); }
+    .cube-back   { transform: rotateY(180deg) translateZ(95px); }
+    .cube-right  { transform: rotateY(90deg) translateZ(95px); }
+    .cube-left   { transform: rotateY(-90deg) translateZ(95px); }
+    .cube-top    { transform: rotateX(90deg) translateZ(95px); }
+    .cube-bottom { transform: rotateX(-90deg) translateZ(95px); }
+
+    @keyframes cubeRotate {
+      from { transform: rotateX(-18deg) rotateY(0deg); }
+      to   { transform: rotateX(-18deg) rotateY(360deg); }
+    }
+
+    .hero-orbit-dot {
+      position: absolute;
+      width: 10px;
+      height: 10px;
+      border-radius: 50%;
+      background: var(--cyan);
+      box-shadow: 0 0 18px var(--cyan);
+    }
+
+    .dot-one { top: 55px; right: 70px; }
+    .dot-two { bottom: 55px; left: 65px; }
+
+    /* =========================
+       4. INTRO STRIP
+    ========================= */
+
+    .intro-strip {
+      border-top: 1px solid var(--border);
+      border-bottom: 1px solid var(--border);
+      background: #0a1828;
+      padding: 25px 0;
+    }
+
+    .intro-strip-inner {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 25px;
+      flex-wrap: wrap;
+    }
+
+    .intro-strip p {
+      color: var(--muted);
+      font-size: 0.9rem;
+    }
+
+    .intro-strip strong {
+      color: var(--cyan);
+      font-family: "Space Grotesk", sans-serif;
+      letter-spacing: 1px;
+    }
+
+    /* =========================
+       5. ABOUT PHIN-VAR
+    ========================= */
+
+    .about-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 65px;
+      align-items: center;
+    }
+
+    .about-copy p {
+      color: var(--muted);
+      margin-bottom: 18px;
+    }
+
+    .about-visual {
+      min-height: 400px;
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      background:
+        radial-gradient(circle at 50% 40%, rgba(39,217,232,0.16), transparent 55%),
+        linear-gradient(145deg, #10243a, #091523);
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .about-visual::before,
+    .about-visual::after {
+      content: "";
+      position: absolute;
+      border: 1px solid rgba(39,217,232,0.2);
+      border-radius: 50%;
+      width: 300px;
+      height: 300px;
+    }
+
+    .about-visual::after {
+      width: 220px;
+      height: 220px;
+    }
+
+    .about-logo {
+      position: relative;
+      z-index: 1;
+      font-family: "Space Grotesk", sans-serif;
+      font-size: 5rem;
+      font-weight: 800;
+      color: var(--cyan);
+      letter-spacing: -7px;
+      text-shadow: 0 0 40px rgba(39,217,232,0.25);
+    }
+
+    .about-note {
+      position: absolute;
+      bottom: 25px;
+      left: 25px;
+      color: var(--muted);
+      font-size: 0.8rem;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+    }
+
+    /* =========================
+       6. SERVICES
+    ========================= */
+
+    .services-section {
+      background: var(--background-light);
+    }
+
+    .section-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: end;
+      gap: 30px;
+      margin-bottom: 48px;
+    }
+
+    .services-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 20px;
+    }
+
+    .service-card {
+      padding: 30px;
+      background: linear-gradient(145deg, #11263d, #0c1a2b);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      min-height: 280px;
+      transition: 0.3s ease;
+    }
+
+    .service-card:hover {
+      transform: translateY(-7px);
+      border-color: rgba(39,217,232,0.55);
+      box-shadow: var(--shadow);
+    }
+
+    .service-icon {
+      width: 53px;
+      height: 53px;
+      display: grid;
+      place-items: center;
+      background: rgba(39,217,232,0.1);
+      border: 1px solid rgba(39,217,232,0.22);
+      border-radius: 13px;
+      color: var(--cyan);
+      font-size: 1.5rem;
+      margin-bottom: 23px;
+    }
+
+    .service-card h3 {
+      font-family: "Space Grotesk", sans-serif;
+      font-size: 1.18rem;
+      margin-bottom: 12px;
+    }
+
+    .service-card p {
+      color: var(--muted);
+      font-size: 0.91rem;
+    }
+
+    /* =========================
+       7. WHAT WE DO FOR CLIENTS
+    ========================= */
+
+    .client-section {
+      background: var(--background);
+    }
+
+    .client-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 18px;
+      margin-top: 42px;
+    }
+
+    .client-item {
+      display: flex;
+      gap: 17px;
+      padding: 23px;
+      border: 1px solid var(--border);
+      border-radius: 13px;
+      background: rgba(16,34,56,0.52);
+    }
+
+    .check-icon {
+      flex-shrink: 0;
+      width: 28px;
+      height: 28px;
+      display: grid;
+      place-items: center;
+      border-radius: 50%;
+      background: rgba(39,217,232,0.13);
+      color: var(--cyan);
+      font-weight: 800;
+    }
+
+    .client-item h3 {
+      font-size: 1rem;
+      margin-bottom: 5px;
+    }
+
+    .client-item p {
+      color: var(--muted);
+      font-size: 0.88rem;
+    }
+
+    /* =========================
+       8. OUR WORK / PROJECTS
+    ========================= */
+
+    .work-section {
+      background: var(--background-light);
+    }
+
+    .projects-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 22px;
+      margin-top: 45px;
+    }
+
+    .project-card {
+      background: #0c1b2d;
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      overflow: hidden;
+      transition: 0.3s ease;
+    }
+
+    .project-card:hover {
+      transform: translateY(-7px);
+      border-color: rgba(39,217,232,0.5);
+      box-shadow: var(--shadow);
+    }
+
+    .project-art {
+      height: 190px;
+      display: grid;
+      place-items: center;
+      position: relative;
+      overflow: hidden;
+      background:
+        radial-gradient(circle at 50% 50%, rgba(39,217,232,0.19), transparent 55%),
+        #10263d;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .project-art::before {
+      content: "";
+      position: absolute;
+      width: 170px;
+      height: 170px;
+      border: 1px solid rgba(39,217,232,0.22);
+      transform: rotate(45deg);
+    }
+
+    .project-art span {
+      position: relative;
+      z-index: 1;
+      font-family: "Space Grotesk", sans-serif;
+      font-size: 2.6rem;
+      font-weight: 800;
+      color: var(--cyan);
+      text-shadow: 0 0 25px rgba(39,217,232,0.35);
+    }
+
+    .project-content {
+      padding: 25px;
+    }
+
+    .project-category {
+      display: inline-block;
+      color: var(--cyan);
+      font-size: 0.7rem;
+      font-weight: 800;
+      letter-spacing: 1.4px;
+      text-transform: uppercase;
+      margin-bottom: 12px;
+    }
+
+    .project-content h3 {
+      font-family: "Space Grotesk", sans-serif;
+      font-size: 1.3rem;
+      margin-bottom: 12px;
+    }
+
+    .project-content p {
+      color: var(--muted);
+      font-size: 0.9rem;
+      min-height: 95px;
+      margin-bottom: 18px;
+    }
+
+    .tech-tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 7px;
+    }
+
+    .tech-tags span {
+      padding: 6px 9px;
+      border: 1px solid var(--border);
+      border-radius: 5px;
+      color: #b7c8d9;
+      font-size: 0.7rem;
+    }
+
+    .portfolio-note {
+      margin-top: 25px;
+      color: var(--muted);
+      font-size: 0.83rem;
+    }
+
+    /* =========================
+       9. TECHNOLOGY STACK
+    ========================= */
+
+    .technology-section {
+      background: var(--background);
+    }
+
+    .technology-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 14px;
+      margin-top: 45px;
+    }
+
+    .technology-item {
+      padding: 22px 16px;
+      text-align: center;
+      background: rgba(16,34,56,0.62);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      transition: 0.25s ease;
+    }
+
+    .technology-item:hover {
+      border-color: var(--cyan);
+      background: rgba(39,217,232,0.07);
+      transform: translateY(-4px);
+    }
+
+    .technology-item strong {
+      display: block;
+      font-family: "Space Grotesk", sans-serif;
+      font-size: 1rem;
+      margin-bottom: 5px;
+    }
+
+    .technology-item small {
+      color: var(--muted);
+      font-size: 0.75rem;
+    }
+
+    /* =========================
+       10. OUR APPROACH
+    ========================= */
+
+    .approach-section {
+      background: var(--background-light);
+    }
+
+    .approach-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 18px;
+      margin-top: 45px;
+    }
+
+    .approach-step {
+      padding: 25px;
+      border-top: 2px solid var(--cyan);
+      background: rgba(16,34,56,0.7);
+      border-radius: 0 0 12px 12px;
+    }
+
+    .step-number {
+      color: var(--cyan);
+      font-family: "Space Grotesk", sans-serif;
+      font-size: 2rem;
+      font-weight: 800;
+      margin-bottom: 15px;
+    }
+
+    .approach-step h3 {
+      margin-bottom: 9px;
+      font-size: 1rem;
+    }
+
+    .approach-step p {
+      color: var(--muted);
+      font-size: 0.86rem;
+    }
+
+    /* =========================
+       11. CONTACT SECTION
+    ========================= */
+
+    .contact-section {
+      background:
+        radial-gradient(ellipse at 80% 40%, rgba(39,217,232,0.10), transparent 40%),
+        var(--background);
+    }
+
+    .contact-grid {
+      display: grid;
+      grid-template-columns: 0.9fr 1.1fr;
+      gap: 55px;
+      margin-top: 45px;
+      align-items: start;
+    }
+
+    .contact-copy p {
+      color: var(--muted);
+      margin-bottom: 28px;
+    }
+
+    .contact-detail {
+      display: flex;
+      align-items: center;
+      gap: 15px;
+      margin-bottom: 20px;
+    }
+
+    .contact-icon {
+      width: 44px;
+      height: 44px;
+      display: grid;
+      place-items: center;
+      background: rgba(39,217,232,0.1);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      color: var(--cyan);
+      font-size: 1.1rem;
+    }
+
+    .contact-detail small {
+      display: block;
+      color: var(--muted);
+      font-size: 0.76rem;
+    }
+
+    .contact-detail a,
+    .contact-detail strong {
+      color: var(--white);
+      font-size: 0.93rem;
+      overflow-wrap: anywhere;
+    }
+
+    .contact-form {
+      padding: 32px;
+      background: rgba(16,34,56,0.78);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      box-shadow: var(--shadow);
+    }
+
+    .contact-form h3 {
+      font-family: "Space Grotesk", sans-serif;
+      font-size: 1.35rem;
+      margin-bottom: 22px;
+    }
+
+    .form-group {
+      margin-bottom: 17px;
+    }
+
+    .form-group label {
+      display: block;
+      font-size: 0.83rem;
+      font-weight: 700;
+      margin-bottom: 8px;
+    }
+
+    .form-group input,
+    .form-group textarea,
+    .form-group select {
+      width: 100%;
+      padding: 13px 14px;
+      border: 1px solid rgba(255,255,255,0.13);
+      border-radius: 8px;
+      background: #091727;
+      color: white;
+      font-size: 0.9rem;
+      outline: none;
+    }
+
+    .form-group input:focus,
+    .form-group textarea:focus,
+    .form-group select:focus {
+      border-color: var(--cyan);
+      box-shadow: 0 0 0 3px rgba(39,217,232,0.08);
+    }
+
+    .form-group textarea {
+      min-height: 130px;
+      resize: vertical;
+    }
+
+    .contact-form .button {
+      width: 100%;
+    }
+
+    .form-note {
+      color: var(--muted);
+      font-size: 0.75rem;
+      margin-top: 13px;
+    }
+
+    /* =========================
+       12. FINAL CALL TO ACTION
+    ========================= */
+
+    .cta-section {
+      padding: 75px 0;
+      background: linear-gradient(110deg, #0d263a, #0b1b2d);
+      border-top: 1px solid var(--border);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .cta-content {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 30px;
+    }
+
+    .cta-content h2 {
+      font-family: "Space Grotesk", sans-serif;
+      font-size: clamp(1.8rem, 4vw, 2.8rem);
+      line-height: 1.15;
+      margin-bottom: 10px;
+    }
+
+    .cta-content p {
+      color: var(--muted);
+    }
+
+    /* =========================
+       13. FOOTER
+    ========================= */
+
+    .footer {
+      padding: 55px 0 25px;
+      background: #050d17;
+    }
+
+    .footer-main {
+      display: grid;
+      grid-template-columns: 1.4fr 0.8fr 0.8fr;
+      gap: 45px;
+      padding-bottom: 40px;
+    }
+
+    .footer-about p {
+      color: var(--muted);
+      font-size: 0.88rem;
+      max-width: 370px;
+      margin-top: 17px;
+    }
+
+    .footer-column h3 {
+      font-size: 0.95rem;
+      margin-bottom: 17px;
+    }
+
+    .footer-column ul {
+      list-style: none;
+    }
+
+    .footer-column li {
+      margin-bottom: 10px;
+    }
+
+    .footer-column a {
+      color: var(--muted);
+      font-size: 0.85rem;
+      transition: color 0.2s ease;
+    }
+
+    .footer-column a:hover {
+      color: var(--cyan);
+    }
+
+    .footer-bottom {
+      padding-top: 22px;
+      border-top: 1px solid rgba(255,255,255,0.09);
+      display: flex;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 15px;
+      color: #71849a;
+      font-size: 0.78rem;
+    }
+
+    .back-to-top {
+      position: fixed;
+      right: 22px;
+      bottom: 22px;
+      width: 44px;
+      height: 44px;
+      display: grid;
+      place-items: center;
+      border: 1px solid var(--cyan);
+      border-radius: 10px;
+      background: #10283b;
+      color: var(--cyan);
+      font-size: 1.3rem;
+      opacity: 0;
+      visibility: hidden;
+      transition: 0.25s ease;
+      z-index: 900;
+    }
+
+    .back-to-top.visible {
+      opacity: 1;
+      visibility: visible;
+    }
+
+    /* =========================
+       14. RESPONSIVE DESIGN
+    ========================= */
+
+    @media (max-width: 1000px) {
+      .nav-links {
+        gap: 16px;
+      }
+
+      .hero-grid {
+        gap: 20px;
+      }
+
+      .services-grid,
+      .projects-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+
+      .technology-grid {
+        grid-template-columns: repeat(3, 1fr);
+      }
+
+      .approach-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+
+    @media (max-width: 760px) {
+      .section {
+        padding: 75px 0;
+      }
+
+      .nav-content {
+        min-height: 72px;
+      }
+
+      .menu-toggle {
+        display: block;
+      }
+
+      .nav-links {
+        position: absolute;
+        top: 72px;
+        left: 0;
+        right: 0;
+        display: none;
+        flex-direction: column;
+        align-items: stretch;
+        gap: 0;
+        padding: 12px 5% 22px;
+        background: #091727;
+        border-bottom: 1px solid var(--border);
+      }
+
+      .nav-links.active {
+        display: flex;
+      }
+
+      .nav-links li a {
+        display: block;
+        padding: 13px 5px;
+      }
+
+      .nav-contact {
+        display: inline-block !important;
+        text-align: center;
+        margin-top: 10px;
+      }
+
+      .hero {
+        min-height: auto;
+        padding: 125px 0 70px;
+      }
+
+      .hero-grid,
+      .about-grid,
+      .contact-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .hero h1 {
+        font-size: clamp(2.8rem, 13vw, 4.3rem);
+        letter-spacing: -2px;
+      }
+
+      .hero-visual {
+        min-height: 320px;
+        margin-top: 15px;
+      }
+
+      .pv-cube,
+      .cube-face {
+        width: 140px;
+        height: 140px;
+      }
+
+      .cube-face {
+        font-size: 2.5rem;
+      }
+
+      .cube-front  { transform: translateZ(70px); }
+      .cube-back   { transform: rotateY(180deg) translateZ(70px); }
+      .cube-right  { transform: rotateY(90deg) translateZ(70px); }
+      .cube-left   { transform: rotateY(-90deg) translateZ(70px); }
+      .cube-top    { transform: rotateX(90deg) translateZ(70px); }
+      .cube-bottom { transform: rotateX(-90deg) translateZ(70px); }
+
+      .visual-orbit {
+        width: 250px;
+        height: 250px;
+      }
+
+      .visual-orbit.orbit-two {
+        width: 300px;
+        height: 300px;
+      }
+
+      .section-top,
+      .cta-content {
+        align-items: flex-start;
+        flex-direction: column;
+      }
+
+      .about-visual {
+        min-height: 300px;
+      }
+
+      .services-grid,
+      .projects-grid,
+      .client-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .technology-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+
+      .approach-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .footer-main {
+        grid-template-columns: 1fr 1fr;
+      }
+
+      .footer-about {
+        grid-column: 1 / -1;
+      }
+    }
+
+    @media (max-width: 420px) {
+      .brand-name {
+        font-size: 0.9rem;
+      }
+
+      .brand-symbol {
+        width: 39px;
+        height: 39px;
+      }
+
+      .technology-grid {
+        grid-template-columns: 1fr 1fr;
+      }
+
+      .contact-form {
+        padding: 22px;
+      }
+
+      .footer-main {
+        grid-template-columns: 1fr;
+      }
+
+      .footer-about {
+        grid-column: auto;
+      }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      *,
+      *::before,
+      *::after {
+        scroll-behavior: auto !important;
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.01ms !important;
+      }
+    }
+  </style>
 </head>
 
 <body>
 
-  <!-- PHIN-VAR TECH OFFICIAL HOMEPAGE DESIGN -->
+  <!-- =========================
+       NAVIGATION
+  ========================== -->
 
-  <img
-    class="phinvar-full-design"
-    src="phinvar-3d-design.png"
-    alt="PHIN-VAR TECH - Building What's Next"
-  >
+  <header class="navbar">
+    <div class="container nav-content">
+
+      <a href="#home" class="brand" aria-label="PHIN-VAR TECH home">
+        <div class="brand-symbol">PV</div>
+        <div class="brand-name">PHIN-VAR <span>TECH</span></div>
+      </a>
+
+      <button class="menu-toggle" id="menuToggle" aria-label="Open navigation" aria-expanded="false">
+        ☰
+      </button>
+
+      <nav aria-label="Main navigation">
+        <ul class="nav-links" id="navLinks">
+          <li><a href="#home">Home</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#services">Services</a></li>
+          <li><a href="#work">Our Work</a></li>
+          <li><a href="#technology">Technology</a></li>
+          <li><a href="#contact" class="nav-contact">Let's Talk</a></li>
+        </ul>
+      </nav>
+
+    </div>
+  </header>
+
+
+  <main>
+
+    <!-- =========================
+         HERO
+    ========================== -->
+
+    <section class="hero" id="home">
+      <div class="container hero-grid">
+
+        <div class="hero-content">
+
+          <div class="hero-tag">
+            <span></span>
+            INNOVATION · TECHNOLOGY · SOLUTIONS
+          </div>
+
+          <h1>
+            Building
+            <span class="gradient-text">What's Next.</span>
+          </h1>
+
+          <p class="hero-description">
+            PHIN-VAR TECH develops innovative software, digital platforms
+            and technology solutions that help businesses solve problems,
+            improve operations and move forward with confidence.
+          </p>
+
+          <div class="hero-actions">
+            <a href="#work" class="button button-primary">
+              Explore Our Work <span>→</span>
+            </a>
+
+            <a href="#contact" class="button button-outline">
+              Start a Conversation
+            </a>
+          </div>
+
+        </div>
+
+        <div class="hero-visual" aria-label="PHIN-VAR three-dimensional PV symbol">
+
+          <div class="visual-orbit"></div>
+          <div class="visual-orbit orbit-two"></div>
+
+          <div class="hero-orbit-dot dot-one"></div>
+          <div class="hero-orbit-dot dot-two"></div>
+
+          <div class="pv-cube">
+            <div class="cube-face cube-front">PV</div>
+            <div class="cube-face cube-back">PV</div>
+            <div class="cube-face cube-right">PV</div>
+            <div class="cube-face cube-left">PV</div>
+            <div class="cube-face cube-top">PV</div>
+            <div class="cube-face cube-bottom">PV</div>
+          </div>
+
+        </div>
+
+      </div>
+    </section>
+
+
+    <!-- =========================
+         INTRO STRIP
+    ========================== -->
+
+    <section class="intro-strip">
+      <div class="container intro-strip-inner">
+        <p><strong>PHIN-VAR TECH</strong></p>
+        <p>Software Development</p>
+        <p>Digital Solutions</p>
+        <p>Technology Innovation</p>
+        <p>Business-Focused Technology</p>
+      </div>
+    </section>
+
+
+    <!-- =========================
+         ABOUT US
+    ========================== -->
+
+    <section class="section" id="about">
+      <div class="container about-grid">
+
+        <div class="about-copy">
+
+          <div class="section-label">Who We Are</div>
+
+          <h2 class="section-heading">
+            Technology with a <span class="accent">purpose.</span>
+          </h2>
+
+          <p>
+            PHIN-VAR TECH is a technology-focused company committed to
+            building practical digital solutions through software,
+            innovation and thoughtful technology development.
+          </p>
+
+          <p>
+            We focus on understanding real business challenges and
+            developing digital tools that can make everyday processes
+            more organised, efficient and accessible.
+          </p>
+
+          <p>
+            From web applications and business systems to software
+            platforms and automation opportunities, our direction is
+            centred on creating technology with practical value.
+          </p>
+
+          <a href="#services" class="button button-primary">
+            Discover What We Do →
+          </a>
+
+        </div>
+
+        <div class="about-visual">
+          <div class="about-logo">PV</div>
+          <div class="about-note">Innovation. Technology. Solutions.</div>
+        </div>
+
+      </div>
+    </section>
+
+
+    <!-- =========================
+         SERVICES
+    ========================== -->
+
+    <section class="section services-section" id="services">
+      <div class="container">
+
+        <div class="section-top">
+          <div>
+            <div class="section-label">Our Services</div>
+
+            <h2 class="section-heading">
+              Technology solutions for <span class="accent">modern business.</span>
+            </h2>
+
+            <p class="section-description">
+              We focus on developing digital products and services
+              designed around business needs and real-world problems.
+            </p>
+          </div>
+        </div>
+
+        <div class="services-grid">
+
+          <article class="service-card">
+            <div class="service-icon">⌘</div>
+            <h3>Custom Software Development</h3>
+            <p>
+              Development of software applications designed around
+              specific business processes, requirements and workflows.
+            </p>
+          </article>
+
+          <article class="service-card">
+            <div class="service-icon">▣</div>
+            <h3>Website Development</h3>
+            <p>
+              Professional, responsive websites that help businesses
+              establish their digital presence and communicate their services.
+            </p>
+          </article>
+
+          <article class="service-card">
+            <div class="service-icon">▤</div>
+            <h3>Web Applications</h3>
+            <p>
+              Browser-based applications that allow users to access
+              digital services, manage information and complete tasks.
+            </p>
+          </article>
+
+          <article class="service-card">
+            <div class="service-icon">⚙</div>
+            <h3>Business Process Automation</h3>
+            <p>
+              Technology solutions that help reduce repetitive manual
+              work and improve the consistency of business processes.
+            </p>
+          </article>
+
+          <article class="service-card">
+            <div class="service-icon">⌕</div>
+            <h3>AI-Powered Solutions</h3>
+            <p>
+              Exploring and developing intelligent software features
+              that can support information handling and business workflows.
+            </p>
+          </article>
+
+          <article class="service-card">
+            <div class="service-icon">◈</div>
+            <h3>Technology Consulting</h3>
+            <p>
+              Helping businesses understand technology opportunities,
+              identify digital needs and plan suitable software solutions.
+            </p>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+
+    <!-- =========================
+         HOW WE HELP CLIENTS
+    ========================== -->
+
+    <section class="section client-section">
+      <div class="container">
+
+        <div class="section-label">Business Value</div>
+
+        <h2 class="section-heading">
+          We help businesses <span class="accent">move forward.</span>
+        </h2>
+
+        <p class="section-description">
+          Technology should solve problems, not create unnecessary
+          complexity. Our focus is on practical solutions that support
+          the way businesses operate.
+        </p>
+
+        <div class="client-grid">
+
+          <article class="client-item">
+            <div class="check-icon">✓</div>
+            <div>
+              <h3>Improve business operations</h3>
+              <p>
+                Build digital systems that help organise everyday
+                activities and business information.
+              </p>
+            </div>
+          </article>
+
+          <article class="client-item">
+            <div class="check-icon">✓</div>
+            <div>
+              <h3>Establish an online presence</h3>
+              <p>
+                Give businesses a professional website through which
+                potential customers can discover their services.
+              </p>
+            </div>
+          </article>
+
+          <article class="client-item">
+            <div class="check-icon">✓</div>
+            <div>
+              <h3>Manage information more effectively</h3>
+              <p>
+                Develop applications that help store, organise and
+                retrieve business information.
+              </p>
+            </div>
+          </article>
+
+          <article class="client-item">
+            <div class="check-icon">✓</div>
+            <div>
+              <h3>Reduce repetitive tasks</h3>
+              <p>
+                Identify opportunities to use software and automation
+                to simplify recurring processes.
+              </p>
+            </div>
+          </article>
+
+          <article class="client-item">
+            <div class="check-icon">✓</div>
+            <div>
+              <h3>Develop digital products</h3>
+              <p>
+                Turn business ideas and identified problems into
+                practical software concepts and applications.
+              </p>
+            </div>
+          </article>
+
+          <article class="client-item">
+            <div class="check-icon">✓</div>
+            <div>
+              <h3>Plan technology improvements</h3>
+              <p>
+                Understand business requirements and explore technology
+                that can support future growth.
+              </p>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+
+    <!-- =========================
+         OUR WORK / PROJECTS
+    ========================== -->
+
+    <section class="section work-section" id="work">
+      <div class="container">
+
+        <div class="section-label">Our Work</div>
+
+        <h2 class="section-heading">
+          Ideas transformed into <span class="accent">digital solutions.</span>
+        </h2>
+
+        <p class="section-description">
+          Explore selected software projects developed as part of
+          PHIN-VAR TECH's technology and product development portfolio.
+        </p>
+
+        <div class="projects-grid">
+
+          <!-- PROJECT 1: CLAIMDESK -->
+
+          <article class="project-card">
+
+            <div class="project-art">
+              <span>CD</span>
+            </div>
+
+            <div class="project-content">
+
+              <div class="project-category">Business Application</div>
+
+              <h3>ClaimDesk</h3>
+
+              <p>
+                A claims and workflow management application designed
+                to organise records, support administrative processes
+                and manage information through a structured interface.
+              </p>
+
+              <div class="tech-tags">
+                <span>C#</span>
+                <span>ASP.NET Core</span>
+                <span>Blazor</span>
+                <span>.NET 8</span>
+                <span>PostgreSQL</span>
+                <span>SQLite</span>
+              </div>
+
+            </div>
+          </article>
+
+
+          <!-- PROJECT 2: PAYFLOW -->
+
+          <article class="project-card">
+
+            <div class="project-art">
+              <span>PF</span>
+            </div>
+
+            <div class="project-content">
+
+              <div class="project-category">Financial Technology Concept</div>
+
+              <h3>PayFlow</h3>
+
+              <p>
+                A demonstration wallet application exploring digital
+                wallet workflows, transaction records and basic
+                financial application functionality. It is a demo,
+                not a real-money financial service.
+              </p>
+
+              <div class="tech-tags">
+                <span>Python</span>
+                <span>FastAPI</span>
+                <span>SQLite</span>
+                <span>API Development</span>
+              </div>
+
+            </div>
+          </article>
+
+
+          <!-- PROJECT 3: SUPPORT MATE AI -->
+
+          <article class="project-card">
+
+            <div class="project-art">
+              <span>AI</span>
+            </div>
+
+            <div class="project-content">
+
+              <div class="project-category">Support Technology</div>
+
+              <h3>Support Mate AI</h3>
+
+              <p>
+                A support platform concept built around knowledge
+                management, support information and structured
+                assistance workflows, with an AI-focused direction.
+              </p>
+
+              <div class="tech-tags">
+                <span>Python</span>
+                <span>FastAPI</span>
+                <span>SQLite</span>
+                <span>Knowledge Base</span>
+              </div>
+
+            </div>
+          </article>
+
+        </div>
+
+        <p class="portfolio-note">
+          These projects form part of our development portfolio.
+          They demonstrate software concepts and technical capabilities;
+          they should not be interpreted as completed paid client engagements.
+        </p>
+
+      </div>
+    </section>
+
+
+    <!-- =========================
+         TECHNOLOGIES
+    ========================== -->
+
+    <section class="section technology-section" id="technology">
+      <div class="container">
+
+        <div class="section-label">Our Technology</div>
+
+        <h2 class="section-heading">
+          Built with modern <span class="accent">technologies.</span>
+        </h2>
+
+        <p class="section-description">
+          We work with a growing range of programming languages,
+          frameworks, databases and development tools to build
+          practical software solutions.
+        </p>
+
+        <div class="technology-grid">
+
+          <div class="technology-item">
+            <strong>HTML5</strong>
+            <small>Web Structure</small>
+          </div>
+
+          <div class="technology-item">
+            <strong>CSS3</strong>
+            <small>Web Design</small>
+          </div>
+
+          <div class="technology-item">
+            <strong>JavaScript</strong>
+            <small>Web Interactivity</small>
+          </div>
+
+          <div class="technology-item">
+            <strong>Python</strong>
+            <small>Backend Development</small>
+          </div>
+
+          <div class="technology-item">
+            <strong>C#</strong>
+            <small>Application Development</small>
+          </div>
+
+          <div class="technology-item">
+            <strong>.NET</strong>
+            <small>Software Framework</small>
+          </div>
+
+          <div class="technology-item">
+            <strong>ASP.NET Core</strong>
+            <small>Web Applications</small>
+          </div>
+
+          <div class="technology-item">
+            <strong>FastAPI</strong>
+            <small>API Development</small>
+          </div>
+
+          <div class="technology-item">
+            <strong>Blazor</strong>
+            <small>Interactive Applications</small>
+          </div>
+
+          <div class="technology-item">
+            <strong>PostgreSQL</strong>
+            <small>Database Technology</small>
+          </div>
+
+          <div class="technology-item">
+            <strong>SQLite</strong>
+            <small>Database Technology</small>
+          </div>
+
+          <div class="technology-item">
+            <strong>Git & GitHub</strong>
+            <small>Version Control</small>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+
+    <!-- =========================
+         OUR APPROACH
+    ========================== -->
+
+    <section class="section approach-section">
+      <div class="container">
+
+        <div class="section-label">How We Work</div>
+
+        <h2 class="section-heading">
+          From business challenge to <span class="accent">digital solution.</span>
+        </h2>
+
+        <p class="section-description">
+          A clear development approach helps ensure that technology
+          is connected to the problem it is intended to solve.
+        </p>
+
+        <div class="approach-grid">
+
+          <article class="approach-step">
+            <div class="step-number">01</div>
+            <h3>Understand</h3>
+            <p>
+              We begin by understanding the business, its needs
+              and the problem that needs attention.
+            </p>
+          </article>
+
+          <article class="approach-step">
+            <div class="step-number">02</div>
+            <h3>Plan</h3>
+            <p>
+              We identify requirements and consider an appropriate
+              digital approach for the project.
+            </p>
+          </article>
+
+          <article class="approach-step">
+            <div class="step-number">03</div>
+            <h3>Develop</h3>
+            <p>
+              We build and refine the proposed solution using
+              suitable software and technology.
+            </p>
+          </article>
+
+          <article class="approach-step">
+            <div class="step-number">04</div>
+            <h3>Improve</h3>
+            <p>
+              We test the work, review the outcome and identify
+              opportunities for improvement.
+            </p>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+
+    <!-- =========================
+         CONTACT
+    ========================== -->
+
+    <section class="section contact-section" id="contact">
+      <div class="container">
+
+        <div class="section-label">Contact Us</div>
+
+        <h2 class="section-heading">
+          Have an idea? Let's <span class="accent">build what's next.</span>
+        </h2>
+
+        <p class="section-description">
+          Tell us about your business, project or technology challenge.
+          Start a conversation with PHIN-VAR TECH.
+        </p>
+
+        <div class="contact-grid">
+
+          <div class="contact-copy">
+
+            <h3 style="font-family: 'Space Grotesk', sans-serif; font-size: 1.45rem; margin-bottom: 14px;">
+              Let's talk about your project.
+            </h3>
+
+            <p>
+              Whether you need a website, a custom software application
+              or guidance on a digital idea, we welcome enquiries
+              about potential projects and collaborations.
+            </p>
+
+            <div class="contact-detail">
+              <div class="contact-icon">✉</div>
+              <div>
+                <small>Email</small>
+                <a href="mailto:hello@phinvar.com">hello@phinvar.com</a>
+              </div>
+            </div>
+
+            <div class="contact-detail">
+              <div class="contact-icon">◎</div>
+              <div>
+                <small>Website</small>
+                <a href="https://phin-var.onrender.com/" target="_blank" rel="noopener noreferrer">
+                  phin-var.onrender.com
+                </a>
+              </div>
+            </div>
+
+            <div class="contact-detail">
+              <div class="contact-icon">⌖</div>
+              <div>
+                <small>Operating Region</small>
+                <strong>South Africa</strong>
+              </div>
+            </div>
+
+          </div>
+
+
+          <!-- CONTACT FORM -->
+
+          <form class="contact-form" id="contactForm">
+
+            <h3>Send us an enquiry</h3>
+
+            <div class="form-group">
+              <label for="name">Your name</label>
+              <input
+                type="text"
+                id="name"
+                name="name"
+                placeholder="Enter your name"
+                autocomplete="name"
+                required
+              >
+            </div>
+
+            <div class="form-group">
+              <label for="email">Your email address</label>
+              <input
+                type="email"
+                id="email"
+                name="email"
+                placeholder="name@example.com"
+                autocomplete="email"
+                required
+              >
+            </div>
+
+            <div class="form-group">
+              <label for="service">What do you need help with?</label>
+              <select id="service" name="service" required>
+                <option value="">Select a service</option>
+                <option value="Website Development">Website Development</option>
+                <option value="Custom Software Development">Custom Software Development</option>
+                <option value="Web Application">Web Application</option>
+                <option value="Business Process Automation">Business Process Automation</option>
+                <option value="AI-Powered Solutions">AI-Powered Solutions</option>
+                <option value="Technology Consulting">Technology Consulting</option>
+                <option value="Other Enquiry">Other Enquiry</option>
+              </select>
+            </div>
+
+            <div class="form-group">
+              <label for="message">Tell us about your project</label>
+              <textarea
+                id="message"
+                name="message"
+                placeholder="Describe your idea, project or business needs..."
+                required
+              ></textarea>
+            </div>
+
+            <button type="submit" class="button button-primary">
+              Send Enquiry →
+            </button>
+
+            <p class="form-note">
+              Your email application will open with your enquiry ready
+              to send. This form does not send information directly
+              to a server.
+            </p>
+
+          </form>
+
+        </div>
+      </div>
+    </section>
+
+
+    <!-- =========================
+         CALL TO ACTION
+    ========================== -->
+
+    <section class="cta-section">
+      <div class="container cta-content">
+
+        <div>
+          <h2>Let's create something meaningful.</h2>
+          <p>Innovation starts with an idea. Technology helps bring it to life.</p>
+        </div>
+
+        <a href="mailto:hello@phinvar.com" class="button button-primary">
+          Contact PHIN-VAR TECH →
+        </a>
+
+      </div>
+    </section>
+
+  </main>
+
+
+  <!-- =========================
+       FOOTER
+  ========================== -->
+
+  <footer class="footer">
+    <div class="container">
+
+      <div class="footer-main">
+
+        <div class="footer-about">
+
+          <a href="#home" class="brand">
+            <div class="brand-symbol">PV</div>
+            <div class="brand-name">PHIN-VAR <span>TECH</span></div>
+          </a>
+
+          <p>
+            Building innovative digital solutions, software and
+            technology for businesses. Innovation. Technology. Solutions.
+          </p>
+
+        </div>
+
+        <div class="footer-column">
+          <h3>Explore</h3>
+          <ul>
+            <li><a href="#about">About Us</a></li>
+            <li><a href="#services">Our Services</a></li>
+            <li><a href="#work">Our Work</a></li>
+            <li><a href="#technology">Technology</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-column">
+          <h3>Get In Touch</h3>
+          <ul>
+            <li><a href="mailto:hello@phinvar.com">Email Us</a></li>
+            <li><a href="#contact">Project Enquiries</a></li>
+            <li><a href="https://phin-var.onrender.com/">Our Website</a></li>
+          </ul>
+        </div>
+
+      </div>
+
+      <div class="footer-bottom">
+        <p>© <span id="currentYear">2026</span> PHIN-VAR TECH. All rights reserved.</p>
+        <p>Innovation · Technology · Solutions</p>
+      </div>
+
+    </div>
+  </footer>
+
+
+  <!-- BACK TO TOP -->
+
+  <a href="#home" class="back-to-top" id="backToTop" aria-label="Back to top">
+    ↑
+  </a>
+
+
+  <!-- =========================
+       JAVASCRIPT
+  ========================== -->
+
+  <script>
+    // MOBILE NAVIGATION
+
+    const menuToggle = document.getElementById("menuToggle");
+    const navLinks = document.getElementById("navLinks");
+
+    menuToggle.addEventListener("click", function () {
+      navLinks.classList.toggle("active");
+
+      const isOpen = navLinks.classList.contains("active");
+
+      menuToggle.setAttribute("aria-expanded", isOpen);
+      menuToggle.textContent = isOpen ? "×" : "☰";
+    });
+
+
+    // CLOSE MOBILE MENU AFTER CLICKING A LINK
+
+    document.querySelectorAll("#navLinks a").forEach(function (link) {
+      link.addEventListener("click", function () {
+        navLinks.classList.remove("active");
+        menuToggle.setAttribute("aria-expanded", "false");
+        menuToggle.textContent = "☰";
+      });
+    });
+
+
+    // BACK TO TOP BUTTON
+
+    const backToTop = document.getElementById("backToTop");
+
+    window.addEventListener("scroll", function () {
+      if (window.scrollY > 400) {
+        backToTop.classList.add("visible");
+      } else {
+        backToTop.classList.remove("visible");
+      }
+    });
+
+
+    // AUTOMATIC COPYRIGHT YEAR
+
+    document.getElementById("currentYear").textContent =
+      new Date().getFullYear();
+
+
+    // CONTACT FORM
+
+    const contactForm = document.getElementById("contactForm");
+
+    contactForm.addEventListener("submit", function (event) {
+      event.preventDefault();
+
+      const name = document.getElementById("name").value.trim();
+      const email = document.getElementById("email").value.trim();
+      const service = document.getElementById("service").value;
+      const message = document.getElementById("message").value.trim();
+
+      if (!name || !email || !service || !message) {
+        alert("Please complete all fields before sending.");
+        return;
+      }
+
+      const subject = encodeURIComponent(
+        "PHIN-VAR TECH Enquiry: " + service
+      );
+
+      const body = encodeURIComponent(
+        "Hello PHIN-VAR TECH,\n\n" +
+        "Name: " + name + "\n" +
+        "Email: " + email + "\n" +
+        "Service: " + service + "\n\n" +
+        "Project Details:\n" + message + "\n\n" +
+        "Sent from the PHIN-VAR TECH website."
+      );
+
+      window.location.href =
+        "mailto:hello@phinvar.com?subject=" + subject + "&body=" + body;
+    });
+  </script>
 
 </body>
-
 </html>
+
+Step 2 — Save and test
+1. Save the file using Ctrl + S.
+2. Make sure the filename is exactly index.html.
+3. Open it in your browser to test it.
+4. Scroll down and check Services, Our Work, Technology and Contact.
+Step 3 — Important details
+- The website uses CSS for the 3D PV design. You do not need a separate hero image.
+- The contact form opens the visitor's email application. It does not yet send enquiries directly to a database or server.
+- The technology list reflects the technologies used in the portfolio projects and the development direction of PHIN-VAR TECH.
+- Do not add fake customer reviews, client names or claims of completed client contracts.
+Let's do one thing at a time: after you paste and save the code, tell me whether the website opens or is still blank. We should get the page displaying correctly before changing anything else.
+
+1 annotation<
